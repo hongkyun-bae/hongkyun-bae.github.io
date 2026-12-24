@@ -45,31 +45,99 @@
 <!--   <header class="bg-primary text-white text-center py-5">
     <div class="container">
       <h1 class="display-4 fw-bold">PRecS Lab</h1>
-      <p class="lead">Personalized AI, Recommendation &amp; Semantics Lab @ Kookmin University</p>
+      <p class="lead">Personalization, Recommender Systems Lab @ Kookmin University</p>
     </div>
   </header> -->
   <header class="hero-header text-center border-bottom">
   <div class="container py-5">
     <h1 class="fw-bold text-white">PRecS Lab</h1>
     <p class="lead text-white mb-1">Personalized AI, Recommendation &amp; Semantics Lab</p>
-    <p class="text-white-50 mb-0">개인화AI·추천·시맨틱 연구실 @ 국민대학교</p>
+    <p class="text-white-50 mb-0">개인화AI · 추천 · 시맨틱 연구실 @ 국민대학교</p>
   </div>
 </header>
 
   <!-- Main Content -->
   <main class="container my-5">
+    <style>
+      .pillar {
+        border-left: 4px solid rgba(var(--bs-primary-rgb), 0.35);
+        padding: .25rem 0 .25rem 1rem;
+        height: 100%;
+      }
+      .pillar.p2 { border-left-color: rgba(var(--bs-primary-rgb), 0.65); }
+      .pillar.p3 { border-left-color: rgba(var(--bs-primary-rgb), 1); }
+      .pillar-step {
+        font-size: .75rem;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: var(--bs-secondary);
+      }
+      .pillar h4 { font-size: 1.2rem; font-weight: 700; margin: .2rem 0 .1rem; }
+      .pillar .ko-title { font-size: .95rem; color: var(--bs-secondary); margin-bottom: .5rem; }
+      .pillar p { margin-bottom: .35rem; }
+      .pillar .ko { font-size: .9rem; color: var(--bs-secondary); word-break: keep-all; }
+      .pillar-keywords { font-size: .85rem; color: var(--bs-primary); font-weight: 600; margin-top: .4rem; }
+      /* Key Achievements 카드의 연구 축 라벨 */
+      .card-pillar {
+        font-size: .75rem;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        color: var(--bs-primary);
+        font-weight: 700;
+        margin-bottom: .35rem;
+      }
+    </style>
+
     <!-- About Section -->
     <section class="mb-5">
       <h2 class="mb-3">About the Lab</h2>
-      <!-- English -->
-      <p class="fs-5" lang="en">
+
+      <p class="fs-5 mb-1" lang="en">
         The <strong>PRecS Lab</strong> (<strong>P</strong>ersonalized AI, <strong>Rec</strong>ommendation &amp; <strong>S</strong>emantics Lab)
-        develops <strong>AI-driven methods</strong> that understand users and content at the level of meaning,
-        enabling more accurate and personalized <strong>Recommender Systems</strong> and <strong>Information Retrieval</strong>.<br>
-        Our research spans <strong>recommender systems</strong>, <strong>LLM-based and generative recommendation</strong>,
-        <strong>semantic representation learning</strong> (embeddings, semantic IDs, knowledge graphs), and <strong>efficient retrieval</strong>,
-        with a focus on <strong>recommendation quality</strong>, <strong>model efficiency</strong>, and
-        <strong>multi-objective optimization</strong>.<br><br>
+        studies AI that gets to know people better.
+        We want to understand what each person <strong>likes</strong> and <strong>needs</strong>,
+        and turn that into experiences that feel <strong>made just for them</strong>.
+      </p>
+      <p class="text-secondary mb-4" lang="ko" style="word-break: keep-all;">
+        <strong>PRecS 연구실</strong>(개인화AI·추천·시맨틱 연구실)은 사람을 더 잘 이해하는 AI를 연구합니다.
+        사용자가 <strong>무엇을 좋아하고 무엇을 필요로 하는지</strong> 이해하고,
+        <strong>한 사람 한 사람에게 꼭 맞는 경험</strong>을 만들고자 합니다.
+      </p>
+
+      <div class="row g-4 mb-4">
+        <div class="col-12 col-md-4">
+          <div class="pillar p1">
+            <div class="pillar-step">01 · Foundation</div>
+            <h4>Personalized AI</h4>
+            <div class="ko-title">개인화 AI</div>
+            <p>Research on personalized AI agents that model each user's preferences, intents, and behavior, and act on the user's behalf.</p>
+            <p class="ko">사용자의 선호·의도·행동을 모델링하고, 개개인에 맞게 판단하고 행동하는 개인화 에이전트에 대한 연구.</p>
+            <div class="pillar-keywords">Personalized Agents · User Modeling</div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="pillar p2">
+            <div class="pillar-step">02 · Application</div>
+            <h4>Recommendation</h4>
+            <div class="ko-title">추천</div>
+            <p>Research on ranking models for real-world recommender and retrieval systems, pursuing accuracy, efficiency, and multi-objective balance.</p>
+            <p class="ko">실서비스 추천·검색을 위한 랭킹 모델을 연구하며, 정확도와 효율, 여러 목표 사이의 균형을 함께 추구.</p>
+            <div class="pillar-keywords">Learning-to-Rank · Multi-objective · Efficiency</div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="pillar p3">
+            <div class="pillar-step">03 · Representation</div>
+            <h4>Semantics</h4>
+            <div class="ko-title">시맨틱</div>
+            <p>Research on representing and reasoning about the meaning of users and items through natural language processing and ontologies.</p>
+            <p class="ko">자연어처리와 온톨로지를 기반으로 사용자와 아이템의 의미를 표현하고 추론하는 기술에 대한 연구.</p>
+            <div class="pillar-keywords">NLP · LLM · Semantic IDs · Ontology &amp; KG</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="fs-5 mb-1" lang="en">
         <span style="color:#0d6efd; font-weight:bold;">
           We are looking for self-motivated and enthusiastic graduate students and undergraduate research interns.
         </span><br>
@@ -77,17 +145,8 @@
         <span style="color:#d63384; font-weight:bold;">hongkyun{@}kookmin.ac.kr</span>
         with a brief introduction, along with your <strong>CV</strong> and <strong>transcript</strong>.
       </p>
-
-      <!-- Korean -->
-      <p class="fs-6 text-secondary border-top pt-3 mt-3" lang="ko" style="word-break: keep-all;">
-        <strong>PRecS 연구실</strong>(개인화AI·추천·시맨틱 연구실)은 사용자와 콘텐츠를 의미 수준에서 이해하는
-        <strong>AI 기술</strong>을 연구하여, 더 정확하고 개인화된 <strong>추천시스템</strong>과 <strong>정보검색</strong> 기술을 만들어 갑니다.<br>
-        주요 연구 분야는 <strong>추천시스템</strong>, <strong>LLM 기반·생성형 추천</strong>,
-        <strong>시맨틱 표현 학습</strong>(임베딩, Semantic ID, 지식그래프), <strong>효율적인 검색 기술</strong>이며,
-        특히 <strong>추천 품질 향상</strong>, <strong>모델 효율화</strong>, <strong>다목적 최적화</strong>에 중점을 두고 있습니다.<br><br>
-        <span style="color:#0d6efd; font-weight:bold;">
-          열정과 주도성을 갖춘 대학원생 및 학부연구생을 모집합니다.
-        </span><br>
+      <p class="text-secondary" lang="ko" style="word-break: keep-all;">
+        <span style="color:#0d6efd; font-weight:bold;">열정과 주도성을 갖춘 대학원생 및 학부연구생을 모집합니다.</span><br>
         관심이 있거나 궁금한 점이 있으면 간단한 자기소개와 함께 <strong>CV</strong>와 <strong>성적증명서</strong>를
         <span style="color:#d63384; font-weight:bold;">hongkyun{@}kookmin.ac.kr</span>로 보내 주세요.
       </p>
@@ -173,95 +232,104 @@
         <div id="topicsCarousel" class="carousel slide" data-bs-ride="false">
           <div class="carousel-inner">
     
-            <!-- Slide 1 -->
+            <!-- Slide 1: 세 연구 축(01 Personalized AI / 02 Recommendation / 03 Semantics)에 하나씩 대응 -->
             <div class="carousel-item active">
               <div class="row g-3">
-                <!-- Card 1 -->
                 <div class="col-12 col-md-6 col-lg-4 d-flex">
                   <div class="card shadow-sm h-100 flex-fill">
                     <a href="https://ojs.aaai.org/index.php/AAAI/article/view/25530" target="_blank" class="card-img-overlay-hover">
-                      <img src="assets/images/topic1.jpg" alt="Accuracy">
+                      <img src="assets/images/topic1.jpg" alt="News recommendation">
                       <div class="overlay-text">News Recommender Systems</div>
                     </a>
                     <div class="card-body d-flex flex-column">
+                      <div class="card-pillar">01 · Personalized AI</div>
                       <p class="card-text mt-auto">
-                        Modeling user behavior with advanced ranking losses (AAAI 2023).
+                        Modeling users' news-reading behavior with advanced ranking losses (AAAI 2023).
                       </p>
                     </div>
                   </div>
                 </div>
-    
-                <!-- Card 2 -->
                 <div class="col-12 col-md-6 col-lg-4 d-flex">
                   <div class="card shadow-sm h-100 flex-fill">
                     <a href="https://doi.org/10.1145/3589334.3645681" target="_blank" class="card-img-overlay-hover">
-                      <img src="assets/images/topic2.jpg" alt="LTR">
+                      <img src="assets/images/topic2.jpg" alt="POI recommendation">
                       <div class="overlay-text">POI Recommender Systems</div>
                     </a>
                     <div class="card-body d-flex flex-column">
+                      <div class="card-pillar">02 · Recommendation</div>
                       <p class="card-text mt-auto">
-                        The improved negative sampling method for a pair-wise LTR technique (WWW 2024).
+                        An improved negative sampling method for pair-wise learning-to-rank (WWW 2024).
                       </p>
                     </div>
                   </div>
                 </div>
-    
-                <!-- Card 3 -->
+                <div class="col-12 col-md-6 col-lg-4 d-flex">
+                  <div class="card shadow-sm h-100 flex-fill">
+                    <a href="publications.html" target="_blank" class="card-img-overlay-hover">
+                      <img src="assets/images/topic6.jpg" alt="Semantic news recommendation" onerror="this.onerror=null;this.src='assets/images/topic1.jpg';">
+                      <div class="overlay-text">Semantic News Recommendation</div>
+                    </a>
+                    <div class="card-body d-flex flex-column">
+                      <div class="card-pillar">03 · Semantics</div>
+                      <p class="card-text mt-auto">
+                        Augmenting news recommendation with users' subjective anticipation via dual-pathway distillation (EMNLP 2026).
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-3">
                 <div class="col-12 col-md-6 col-lg-4 d-flex">
                   <div class="card shadow-sm h-100 flex-fill">
                     <a href="https://doi.org/10.1145/3696410.3714731" target="_blank" class="card-img-overlay-hover">
-                      <img src="assets/images/topic3.jpg" alt="Lightweight">
+                      <img src="assets/images/topic3.jpg" alt="Multi-objective optimization">
                       <div class="overlay-text">Multi-Objective Optimization</div>
                     </a>
                     <div class="card-body d-flex flex-column">
+                      <div class="card-pillar">02 · Recommendation</div>
                       <p class="card-text mt-auto">
                         A list-wise LTR method for multi-objective optimization (WWW 2025).
                       </p>
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-    
-            <!-- Slide 2 (추가 카드들) -->
-            <div class="carousel-item">
-              <div class="row g-3">
-                <!-- 다른 카드들 동일한 구조 -->
-                <!-- Card 4 -->
                 <div class="col-12 col-md-6 col-lg-4 d-flex">
                   <div class="card shadow-sm h-100 flex-fill">
                     <a href="https://ieeexplore.ieee.org/document/10184833" target="_blank" class="card-img-overlay-hover">
-                      <img src="assets/images/topic4.jpg" alt="Accuracy">
+                      <img src="assets/images/topic4.jpg" alt="Broadcasting recommendation">
                       <div class="overlay-text">Broadcasting Show Recommender Systems</div>
                     </a>
                     <div class="card-body d-flex flex-column">
+                      <div class="card-pillar">02 · Recommendation</div>
                       <p class="card-text mt-auto">
-                        A competition-aware modeling for the broadcasting recommender system (IEEE ICDE 2023).
+                        Competition-aware modeling for broadcasting show recommendation (IEEE ICDE 2023).
                       </p>
                     </div>
                   </div>
                 </div>
-    
-                <!-- Card 5 -->
                 <div class="col-12 col-md-6 col-lg-4 d-flex">
                   <div class="card shadow-sm h-100 flex-fill">
                     <a href="https://doi.org/10.1145/3589335.3651529" target="_blank" class="card-img-overlay-hover">
-                      <img src="assets/images/topic5.jpg" alt="LTR">
+                      <img src="assets/images/topic5.jpg" alt="Profit-aware recommendation">
                       <div class="overlay-text">Profit-aware Recommender Systems</div>
                     </a>
                     <div class="card-body d-flex flex-column">
+                      <div class="card-pillar">02 · Recommendation</div>
                       <p class="card-text mt-auto">
-                        Ranking promotion for profitable items to maximize the platform's profits (WWW 2024 Poster).
+                        Ranking promotion for profitable items to maximize platform profits (WWW 2024 Poster).
                       </p>
                     </div>
                   </div>
                 </div>
-    
               </div>
             </div>
-    
+
           </div>
-    
+
           <!-- Carousel Controls -->
           <button class="carousel-control-prev" type="button" data-bs-target="#topicsCarousel" data-bs-slide="prev">
             <span class="carousel-control-prev-icon"></span>
